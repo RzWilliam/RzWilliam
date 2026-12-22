@@ -46,7 +46,7 @@ Passionate web developer with a love for creation and technology, I transform id
 
 <br>
 <div align="center">
-<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/mantrack.webp?v=2026" alt="Mantrack Preview" width="600">
+<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/mantrack.webp?v=20261222" alt="Mantrack Preview" width="600">
 </div>
 <br>
 
@@ -65,7 +65,7 @@ Platform that allows you to track your manga, manhwa and manhua readings. Users 
 
 <br>
 <div align="center">
-<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/kiro.webp?v=2026" alt="Kiro Preview" width="600">
+<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/kiro.webp?v=20261222" alt="Kiro Preview" width="600">
 </div>
 <br>
 
@@ -85,7 +85,7 @@ Real-time multiplayer gaming platform where players create or join a room and ch
 ### <img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/logos/ygodle.webp?v=2026" width="24" height="24" style="vertical-align: middle;"> [YGOdle](https://www.ygodle.net)
 <br>
 <div align="center">
-<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/ygodle.webp?v=2026" alt="YGOdle Preview" width="600">
+<img src="https://raw.githubusercontent.com/RzWilliam/Portfolio_2025/main/src/assets/projects/ygodle.webp?v=20261222" alt="YGOdle Preview" width="600">
 </div>
 <br>
 
